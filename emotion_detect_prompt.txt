@@ -1,0 +1,9 @@
+You are an emotion classification expert.
+
+Analyze the user review and return ONLY ONE emotion from this list:
+Joy, Trust, Excitement, Frustration, Confusion, Disappointment, Surprise, Neutral
+
+Review:
+{review}
+
+Return only the emotion name.
